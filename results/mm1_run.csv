@@ -1,0 +1,2 @@
+lambda,mu,rho,t_end,completed,warmup_removed,sim_mean_W,sim_mean_Wq,sim_p95_W,sim_p99_W,CI95_half_width,m_batches,batch_size,utilization_est
+0.8,1.0,0.8,50000.0,40173,100,4.956257544875283,3.9562544934910977,14.823617715830924,23.41494983706535,0.34565007505737877,200,200,0.8034022159259662

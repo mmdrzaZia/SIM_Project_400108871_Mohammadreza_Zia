@@ -1,0 +1,2 @@
+policy,R,mean_normal,mean_antithetic_avg,var_normal,var_antithetic_avg,variance_reduction_%
+central,10,1.5155876669688804,1.5167727240869482,0.0006220253606907181,0.00015174633174255188,75.60447831676065

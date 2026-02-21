@@ -1,0 +1,16 @@
+{
+  "dataset_id": "01",
+  "dataset_path": "data/DS01.csv",
+  "student_id": "400108871",
+  "n_servers": 2,
+  "policies": ["central","per_server_rr"],
+  "t_end": 20000.0,
+  "replications": 10,
+  "trace_limit": 350,
+  "service_scale": 1.0,
+  "warmup": {"enabled": true, "window": 50, "eps": 0.01, "min_index": 100},
+  "batch_means": {"batch_size": 200},
+  "sla_threshold": 2.0,
+  "base_seed": 10000,
+  "figures": {"bins_hist": 25}
+}

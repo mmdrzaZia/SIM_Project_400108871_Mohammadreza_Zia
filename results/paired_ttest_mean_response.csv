@@ -1,0 +1,2 @@
+polA,polB,metric,n,t,p,mean_diff
+central,per_server_rr,mean_response,10,-101.42388819858063,4.467399467663705e-15,-0.3927205578359029
